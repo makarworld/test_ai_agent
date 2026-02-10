@@ -1,0 +1,8 @@
+.env
+*/__pycache__
+/logs/*
+/browser_data/*
+*.cursor
+docs.txt
+tz.txt
+hh.html
